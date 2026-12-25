@@ -1,4 +1,4 @@
-FROM oven/bun:1.3-slim
+FROM oven/bun:1.4.2-alpine
 WORKDIR /app
 COPY package.json bun.lock .npmrc ./
 RUN bun install --production --frozen-lockfile
