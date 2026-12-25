@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="acyka card">
+<title>acyka · card</title>
+<defs><linearGradient id="g-card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C79BFF"/><stop offset="1" stop-color="#6A24F0"/></linearGradient>
+<radialGradient id="l-card" cx=".28" cy=".04" r=".85"><stop offset="0" stop-color="#fff" stop-opacity=".42"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<linearGradient id="r-card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".45" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#fff" stop-opacity=".2"/></linearGradient>
+<filter id="s-card" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation=".55"/><feOffset dy=".6"/><feComponentTransfer><feFuncA type="linear" slope=".32"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g transform="scale(0.83524)"><path d="M306.5,0 C520,0 613,93 613,306.5 C613,520 520,613 306.5,613 C93,613 0,520 0,306.5 C0,93 93,0 306.5,0 Z" fill="url(#g-card)"/><path d="M306.5,0 C520,0 613,93 613,306.5 C613,520 520,613 306.5,613 C93,613 0,520 0,306.5 C0,93 93,0 306.5,0 Z" fill="url(#l-card)"/><path d="M306.5,0 C520,0 613,93 613,306.5 C613,520 520,613 306.5,613 C93,613 0,520 0,306.5 C0,93 93,0 306.5,0 Z" transform="translate(4 4) scale(0.98695)" fill="none" stroke="url(#r-card)" stroke-width="8"/></g>
+<g transform="translate(256 256) scale(13.653) translate(-12 -12)"><g opacity=".55"><path d="M5.4 4.2h13.2a3 3 0 0 1 3 3v9.6a3 3 0 0 1-3 3H5.4a3 3 0 0 1-3-3V7.2a3 3 0 0 1 3-3z" fill="#fff" stroke="none"/></g><g filter="url(#s-card)"><path d="M7.4 15.4v-3.2M12 15.4V8.6M16.6 15.4v-4.8" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+</svg>
