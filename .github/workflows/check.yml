@@ -13,3 +13,8 @@ jobs:
       - run: bun install --frozen-lockfile
       - run: bun run check
       - run: bun test
+      - run: docker build -t card .
+      - name: the image answers
+        run: |
+          docker run -d -p 3000:3000 card
+          curl -sSf --retry 10 --retry-delay 1 --retry-all-errors localhost:3000/health
